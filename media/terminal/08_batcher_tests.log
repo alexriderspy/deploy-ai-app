@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro deploy-ai-app % python -m pytest tests/test_batcher.py -v --no-header
+$ python -m pytest tests/test_batcher.py -v --no-header
 ============================= test session starts ==============================
 collecting ... collected 2 items
 

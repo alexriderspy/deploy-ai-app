@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro deploy-ai-app % curl -s localhost:54588/metrics
+$ curl -s localhost:54588/metrics
 # HELP python_gc_objects_collected_total Objects collected during gc
 # TYPE python_gc_objects_collected_total counter
 python_gc_objects_collected_total{generation="0"} 10645.0

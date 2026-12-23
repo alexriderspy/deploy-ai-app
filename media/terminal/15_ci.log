@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro deploy-ai-app % gh run view 39540543306
+$ gh run view 39540543306
 
 ✓ main ci · 39540543306
 Triggered via push about 2 minutes ago

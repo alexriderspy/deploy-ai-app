@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro deploy-ai-app % uvicorn app.main:app --port 54588 --no-access-log
+$ uvicorn app.main:app --port 54588 --no-access-log
 INFO:     Started server process [22740]
 INFO:     Waiting for application startup.
 W1021 09:17:13.439000 22740 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.

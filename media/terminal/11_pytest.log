@@ -1,4 +1,4 @@
-sreemanti@MacBook-Pro deploy-ai-app % python -m pytest -v --no-header
+$ python -m pytest -v --no-header
 ============================= test session starts ==============================
 collecting ... collected 8 items
 
